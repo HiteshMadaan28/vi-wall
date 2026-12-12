@@ -14,8 +14,8 @@ export default function ClipPage() {
         Copy to <span className="neon-text">Clipboard</span>
       </h1>
       <p className="mt-2 text-ink-dim">
-        Tap the button to copy a random snippet to your clipboard, then check it in
-        the Clipboard Viewer app.
+        Tap the button below: the snippet is copied to your clipboard and the App
+        Store opens to install the app.
       </p>
       <div className="mt-6">
         <ClipCopy />
